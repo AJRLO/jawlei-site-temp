@@ -41,11 +41,12 @@
       "preset": "lines",
       "line2": "a graphic",
       "line3": "designer",
-      "copy": "Crafting identities, logotypes and colour systems that feel alive. Every mark starts by hand and is refined until it holds up at any size."
+      "copy": "Crafting identities, logotypes and colour systems that feel alive. Every mark starts by hand and is refined until it holds up at any size.",
+      "image": "content/images/intro-3lpyq.webp"
     },
     "work": {
       "enabled": true,
-      "preset": "wipe"
+      "preset": "fade"
     },
     "services": {
       "enabled": true,
