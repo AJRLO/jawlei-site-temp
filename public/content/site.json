@@ -1,0 +1,146 @@
+{
+  "version": 1,
+  "site": {
+    "name": "jawlei",
+    "role": "graphic designer",
+    "email": "jawlei@aspectratio.agency",
+    "since": "2024",
+    "year": "2027",
+    "socials": [
+      {
+        "label": "Instagram",
+        "short": "Ig",
+        "href": "#"
+      },
+      {
+        "label": "Behance",
+        "short": "Be",
+        "href": "#"
+      },
+      {
+        "label": "Pinterest",
+        "short": "Pn",
+        "href": "#"
+      }
+    ]
+  },
+  "motion": {
+    "smoothScroll": true,
+    "smoothness": 5,
+    "loader": true
+  },
+  "sections": {
+    "hero": {
+      "preset": "fly",
+      "welcome": "Welcome",
+      "tagline": "Bringing brands to life through",
+      "taglineAccent": "shape, type & colour"
+    },
+    "intro": {
+      "enabled": true,
+      "preset": "lines",
+      "line2": "a graphic",
+      "line3": "designer",
+      "copy": "Crafting identities, logotypes and colour systems that feel alive. Every mark starts by hand and is refined until it holds up at any size."
+    },
+    "work": {
+      "enabled": true,
+      "preset": "wipe"
+    },
+    "services": {
+      "enabled": true,
+      "preset": "scrub",
+      "eyebrow": "You need it? I make it",
+      "items": [
+        "branding",
+        "logo design",
+        "typography",
+        "illustration",
+        "art direction"
+      ]
+    },
+    "footer": {
+      "preset": "lines",
+      "ask": "Ready to work together?",
+      "bigWord": "made®"
+    },
+    "project": {
+      "expand": "expand",
+      "statement": "scrub",
+      "statementEyebrow": "Design details",
+      "statementLines": [
+        "Visuals that",
+        "leave",
+        "a lasting",
+        "impression"
+      ]
+    }
+  },
+  "projects": [
+    {
+      "id": "p1",
+      "slug": "jawlei-made",
+      "title": "Jawlei Made®",
+      "category": "Brand Identity",
+      "year": "2026",
+      "client": "jawlei®",
+      "role": "Design & direction",
+      "art": "made",
+      "lede": "A maker’s seal for everything that leaves the studio",
+      "body": "The liquid wordmark paired with a steady geometric “made®” - a stamp of authorship that sits on prints, packaging and screens alike.",
+      "gallery": []
+    },
+    {
+      "id": "p2",
+      "slug": "liquid-wordmark",
+      "title": "Liquid Wordmark",
+      "category": "Logotype",
+      "year": "2025",
+      "client": "jawlei®",
+      "role": "Design & direction",
+      "art": "wordmark",
+      "lede": "Lettering that moves like ink poured on paper",
+      "body": "Hand-drawn, then refined curve by curve: a signature that swells and tapers, ending in an orbit that holds the whole name together.",
+      "gallery": []
+    },
+    {
+      "id": "p3",
+      "slug": "j-monogram",
+      "title": "The J Monogram",
+      "category": "Symbol Design",
+      "year": "2025",
+      "client": "jawlei®",
+      "role": "Design & direction",
+      "art": "mono",
+      "lede": "Two planes, one letter, built to work at any size",
+      "body": "A folded, architectural J made of two flat planes. It holds up as a favicon and as a six-metre wall graphic.",
+      "gallery": []
+    },
+    {
+      "id": "p4",
+      "slug": "blob-type",
+      "title": "Blob Type",
+      "category": "Typography",
+      "year": "2025",
+      "client": "jawlei®",
+      "role": "Design & direction",
+      "art": "type",
+      "lede": "A soft display alphabet with heavy, rounded forms",
+      "body": "Puddled, rounded letterforms set tight enough to read as one shape: playful from a distance, precise up close.",
+      "gallery": []
+    },
+    {
+      "id": "p5",
+      "slug": "colour-system",
+      "title": "Colour System",
+      "category": "Visual System",
+      "year": "2026",
+      "client": "jawlei®",
+      "role": "Design & direction",
+      "art": "palette",
+      "lede": "Regal navy, beige, charcoal brown, royal gold, ink black",
+      "body": "Five colours set on a shared slant. Beige and charcoal carry the fields, gold is the accent, and navy and ink add depth.",
+      "gallery": []
+    }
+  ]
+}
